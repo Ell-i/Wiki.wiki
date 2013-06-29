@@ -1,9 +1,9 @@
 Ell-i system main wiki
 
-# [General Description]
+# [[General Description]]
 
-# [Reference Manual]
+# [[Reference Manual]]
 
-# [Learning Center]
+# [[Learning Center]]
 
-# [Unorganisation]
+# [[Unorganisation]]
