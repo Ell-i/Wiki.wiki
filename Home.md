@@ -8,9 +8,10 @@ Ell-i system main wiki
 
 # [[Unorganisation]]
 
-Ell-i hosted a one-day tutorial workshop at Grenoble in June 2013 as part of the EIT ICT Labs Smart Spaces Summer School for doctoral students. This was prepared in great hurry during the few weeks before event, intermixed with last stages of producing a 0-series run of Ell-duino boards. Thus the documentation is very unorganised and needs heavy refactoring. There are some gems hidden in there and mostly they represent the bulk of Ell-i documentation as of now, end of June 2013.
+Ell-i hosted a one-day tutorial workshop at Grenoble in June 2013 as part of the EIT ICT Labs Smart Spaces Summer School for doctoral students. This was prepared in great hurry during the few weeks before event, intermixed with last stages of producing a 0-series run of Ell-duino boards. Thus the documentation is very unorganised and needs heavy refactoring. Still, this represents the bulk of Ell-i documentation as of end of June, 2013. Not everything is linked in the front page, so I've linked the list of pages as well.
 
-[List of pages for the Grenoble tutorial workshop](https://github.com/Ell-i/Hackathon/wiki/_pages)
+- [Front page for the  Grenoble tutorial workshop](https://github.com/Ell-i/Hackathon/wiki/)
+- [List of pages for the Grenoble tutorial workshop](https://github.com/Ell-i/Hackathon/wiki/_pages)
 
 # Useful links
 
