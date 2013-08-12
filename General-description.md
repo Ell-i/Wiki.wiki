@@ -12,10 +12,30 @@ Currently implemented nodes are:
 
 - Ell-duino development platform - a roughly Arduino Due compatible devboard with shield interface
 
+Planned nodes and hardware add-ons:
+
+1. Mini Ell-i
+   a roughly matchbox-sized Ell-i node with sandwich construction
+
+1. Motor shield
+   a three phase inverter bridge using PoE or external DC supply
+
+1. Legacy electricity shield
+   an optically isolated shield for sensing and controlling 240/400VAC legacy electricity 
+
+1. LED shield
+   a multichannel buck converter for driving power leds from PoE,
+   much like in [The Grenoble Experiment][]
+
+1. Fluorescent shield
+   a shield for driving fluorescent lamps, because best colour rendition is available in here
+
 
 # Software
 
 Ell-i software is programmed in C using either Arduino IDE or your favorite code editing tools. Software is downloaded to Ell-i nodes via a special programmer that acts also as a remote debugger.
+
+Currently the Ell-i runtime supports Ethernet and IP when programmed using C while the Arduino IDE full support for Ell-i hardware is in the works.
 
 # Tools
 
