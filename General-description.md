@@ -3,7 +3,7 @@ General description of Ell-i system
 # System
 
 Ell-i is a distributed computer control system. Controller nodes are freely programmable and extendable. Nodes communicate with each other via IP over Ethernet. External systems may connect to Ell-i system via Ethernet or through an Ell-i node acting as protocol translator.
-Ell-i node's system architecture is based on open source electronics prototyping platform [Arduino](http://arduino.cc/) (http://arduino.cc/). See light introduction to Arduino by a nice [comic](http://playground.arduino.cc/uploads/Main/arduino_comic_v0004.pdf): http://playground.arduino.cc/uploads/Main/arduino_comic_v0004.pdf.
+Ell-i node's system architecture is based on open source electronics prototyping platform [Arduino](http://arduino.cc/) (http://arduino.cc/). See light introduction to Arduino by a nice [comic](http://playground.arduino.cc/uploads/Main/arduino_comic_v0004.pdf). 
 Ell-i enables both the management of sensors and actuators, even the main focus is on actuators. 
 
 # Hardware
