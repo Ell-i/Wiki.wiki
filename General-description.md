@@ -12,7 +12,7 @@ Ell-i system nodes are powered from the Ethernet communication line using standa
 
 Currently implemented nodes are:
 
-- Ell-duino development platform - a roughly Arduino Due compatible devboard with shield interface
+- Ell-duino development platform - a roughly [Arduino Due](http://arduino.cc/en/Main/arduinoBoardDue) compatible devboard with shield interface
 
 Planned nodes and hardware add-ons:
 
