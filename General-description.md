@@ -36,7 +36,7 @@ Planned nodes and hardware add-ons:
 # Software
 
 Ell-i system is programmed in C using either [Arduino IDE](http://arduino.cc/en/main/software) or in raw form your favorite code editing tools. Software is downloaded to Ell-i nodes via a special programmer that acts also as a remote debugger. 
-Ell-i's runtime environment is compound of two parts: 1) Arduino runtime (the platform SW, modified only by Arduino community) and 2) Ell-i specific runtime, which is modifiable by Ell-i development community. Ell-i runtime SW is devided further into 3 modules: Arduino API (ardelli), System and variants (elldvino, baselli, flolelli,..). 
+Ell-i's runtime environment is compound of two parts: 1) Arduino runtime (the platform SW, modified only by Arduino community) and 2) Ell-i specific runtime, which is modifiable by Ell-i development community. Ell-i runtime SW is devided further into 3 modules: Arduino API (ardelli), System and variants (elldvino, baselli, flolelli,..). The latest Ell-i specific runtime SW is maintained in github.
 
 Currently the Ell-i runtime supports Ethernet and IP when programmed using C while the Arduino IDE full support for Ell-i hardware is in the works.
 
