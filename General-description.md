@@ -56,6 +56,18 @@ The system may be programmed using the Arduino IDE. These features mean rapid st
 ##[Getting input from sensors](https://github.com/Ell-i/Hackathon/wiki/Arduino-getting-input-from-sensors)
 ##[Prototyping with a breadboard](https://github.com/Ell-i/Hackathon/wiki/Arduino-prototyping-with-a-breadboard)
 
+
+#About Ellduino system
+
+##[Board inventory](https://github.com/Ell-i/Hackathon/wiki/Ellduino-board-inventory)
+##[Development board](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-board)
+##[Development environment](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-environment)
+##[Board expansion headers](https://github.com/Ell-i/Hackathon/wiki/Ellduino-expansion-headers)
+##[Software extension](https://github.com/Ell-i/Hackathon/wiki/Ellduino-extension)
+##[Hardware examples](https://github.com/Ell-i/Hackathon/wiki/Ellduino-hardware-examples)
+##[Serial programming interface](https://github.com/Ell-i/Hackathon/wiki/Ellduino-serial-programming-interface)
+
+
 # External components
 
 Default components so far seen compliance with ell-i system:
