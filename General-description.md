@@ -1,4 +1,4 @@
-General description of Ell-i system
+General description of Ell-i system. This description is meant to developers, who create new applications on top of ell-i system.
 
 # System
 
@@ -45,3 +45,13 @@ Currently the Ell-i runtime supports Ethernet and IP when programmed using C whi
 The Ell-duino development board is compatible with most Arduino and Arduino Mega shields. These shields take off a lot of the basic burden of electronics development making the node development more of a modular approach. We aim to provide support for as many existing shields as possible and extend the range by providing shields related to control tasks such as protocol translators, input/output, motor control and power supplies.
 
 The system may be programmed using the Arduino IDE. These features mean rapid start and easy entry for developers. For advanced developers we suggest using your favourite code editor and a version control system such as git. This allows for distributed agile developing process and possibility of sharing work between projects.
+
+# External components
+
+Following components so far seen compliance with ell-i system:
+
+Components DHT22 humidity sensor
+Components DS18B22 temperature sensor
+Components ENC28J60 Ethernet chip
+Components HC SR04 ultrasound
+Components STM32F051 micro controller
