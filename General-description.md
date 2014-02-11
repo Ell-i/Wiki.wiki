@@ -50,7 +50,7 @@ The system may be programmed using the Arduino IDE. These features mean rapid st
 
 Following components so far seen compliance with ell-i system:
 
-Components DHT22 humidity sensor
+[DHT22 humidity sensor](https://github.com/Ell-i/Hackathon/wiki/Components-DHT22-humidity-sensor)
 Components DS18B22 temperature sensor
 Components ENC28J60 Ethernet chip
 Components HC SR04 ultrasound
