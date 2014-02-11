@@ -48,7 +48,7 @@ The system may be programmed using the Arduino IDE. These features mean rapid st
 
 # External components
 
-Following components so far seen compliance with ell-i system:
+Default components so far seen compliance with ell-i system:
 
 ##[DHT22 humidity sensor](https://github.com/Ell-i/Hackathon/wiki/Components-DHT22-humidity-sensor)
 ##[DS18B22 temperature sensor](https://github.com/Ell-i/Hackathon/wiki/Components-DS18B22-temperature-sensor)
