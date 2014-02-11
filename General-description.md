@@ -50,8 +50,8 @@ The system may be programmed using the Arduino IDE. These features mean rapid st
 
 Following components so far seen compliance with ell-i system:
 
-## # [DHT22 humidity sensor](https://github.com/Ell-i/Hackathon/wiki/Components-DHT22-humidity-sensor)
-## [DS18B22 temperature sensor](https://github.com/Ell-i/Hackathon/wiki/Components-DS18B22-temperature-sensor)
-[ENC28J60 Ethernet chip](https://github.com/Ell-i/Hackathon/wiki/Components-ENC28J60)
-[HC SR04 ultrasound](https://github.com/Ell-i/Hackathon/wiki/Components-HC-SR04-ultrasound)
-[STM32F051 micro controller](https://github.com/Ell-i/Hackathon/wiki/Components-STM32F051)
+##[DHT22 humidity sensor](https://github.com/Ell-i/Hackathon/wiki/Components-DHT22-humidity-sensor)
+##[DS18B22 temperature sensor](https://github.com/Ell-i/Hackathon/wiki/Components-DS18B22-temperature-sensor)
+##[ENC28J60 Ethernet chip](https://github.com/Ell-i/Hackathon/wiki/Components-ENC28J60)
+##[HC SR04 ultrasound](https://github.com/Ell-i/Hackathon/wiki/Components-HC-SR04-ultrasound)
+##[STM32F051 micro controller](https://github.com/Ell-i/Hackathon/wiki/Components-STM32F051)
