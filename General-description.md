@@ -55,6 +55,7 @@ The system may be programmed using the Arduino IDE. These features mean rapid st
 ##[Basic digital output](https://github.com/Ell-i/Hackathon/wiki/Arduino-basic-digital-output)
 ##[Getting input from sensors](https://github.com/Ell-i/Hackathon/wiki/Arduino-getting-input-from-sensors)
 ##[Prototyping with a breadboard](https://github.com/Ell-i/Hackathon/wiki/Arduino-prototyping-with-a-breadboard)
+##[Compile on Arduino Due](https://github.com/Ell-i/Hackathon/wiki/compile-on-Arduino-Due)
 
 
 #About Ellduino system
@@ -67,6 +68,10 @@ The system may be programmed using the Arduino IDE. These features mean rapid st
 ##[Hardware examples](https://github.com/Ell-i/Hackathon/wiki/Ellduino-hardware-examples)
 ##[Serial programming interface](https://github.com/Ell-i/Hackathon/wiki/Ellduino-serial-programming-interface)
 
+#Ell-i Runtime
+
+##[Design](https://github.com/Ell-i/Hackathon/wiki/ELLi-runtime-design)
+##[Getting started](https://github.com/Ell-i/Hackathon/wiki/ELLi-Runtime-Getting-Started)
 
 # External components
 
