@@ -55,3 +55,9 @@ Default components so far seen compliance with ell-i system:
 ##[ENC28J60 Ethernet chip](https://github.com/Ell-i/Hackathon/wiki/Components-ENC28J60)
 ##[HC SR04 ultrasound](https://github.com/Ell-i/Hackathon/wiki/Components-HC-SR04-ultrasound)
 ##[STM32F051 micro controller](https://github.com/Ell-i/Hackathon/wiki/Components-STM32F051)
+
+# Additional information about electronics design 
+
+##[Electronic isolation and multi voltage desing](https://github.com/Ell-i/Hackathon/wiki/Electronics-isolation-and-multi-voltage-design)
+##[Electronic oscilloscope measurements](https://github.com/Ell-i/Hackathon/wiki/Electronics-oscilloscope-measurements)
+Electronics oscilloscope measurements
