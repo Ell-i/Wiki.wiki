@@ -46,6 +46,16 @@ The Ell-duino development board is compatible with most Arduino and Arduino Mega
 
 The system may be programmed using the Arduino IDE. These features mean rapid start and easy entry for developers. For advanced developers we suggest using your favourite code editor and a version control system such as git. This allows for distributed agile developing process and possibility of sharing work between projects.
 
+#About Arduino System 
+
+##[boards](https://github.com/Ell-i/Hackathon/wiki/Arduino-Atmel-8-bit-AVR-MCUs)
+##[Basic analogue input](https://github.com/Ell-i/Hackathon/wiki/Arduino-basic-analogue-input)
+##[Advanced analogue input](https://github.com/Ell-i/Hackathon/wiki/Arduino-advanced-analogue-input)
+##[Basic binary input](https://github.com/Ell-i/Hackathon/wiki/Arduino-basic-binary-input)
+##[Basic digital output](https://github.com/Ell-i/Hackathon/wiki/Arduino-basic-digital-output)
+##[Getting input from sensors](https://github.com/Ell-i/Hackathon/wiki/Arduino-getting-input-from-sensors)
+##[Prototyping with a breadboard](https://github.com/Ell-i/Hackathon/wiki/Arduino-prototyping-with-a-breadboard)
+
 # External components
 
 Default components so far seen compliance with ell-i system:
@@ -60,4 +70,5 @@ Default components so far seen compliance with ell-i system:
 
 ##[Electronic isolation and multi voltage desing](https://github.com/Ell-i/Hackathon/wiki/Electronics-isolation-and-multi-voltage-design)
 ##[Electronic oscilloscope measurements](https://github.com/Ell-i/Hackathon/wiki/Electronics-oscilloscope-measurements)
+
  
