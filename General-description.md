@@ -60,4 +60,4 @@ Default components so far seen compliance with ell-i system:
 
 ##[Electronic isolation and multi voltage desing](https://github.com/Ell-i/Hackathon/wiki/Electronics-isolation-and-multi-voltage-design)
 ##[Electronic oscilloscope measurements](https://github.com/Ell-i/Hackathon/wiki/Electronics-oscilloscope-measurements)
-Electronics oscilloscope measurements
+ 
