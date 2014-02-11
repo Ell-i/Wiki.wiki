@@ -60,8 +60,8 @@ The system may be programmed using the Arduino IDE. These features mean rapid st
 
 #About Ellduino system
 
-##[Board inventory](https://github.com/Ell-i/Hackathon/wiki/Ellduino-board-inventory)
 ##[Development board](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-board)
+##[Board inventory](https://github.com/Ell-i/Hackathon/wiki/Ellduino-board-inventory)
 ##[Development environment](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-environment)
 ##[Board expansion headers](https://github.com/Ell-i/Hackathon/wiki/Ellduino-expansion-headers)
 ##[Software extension](https://github.com/Ell-i/Hackathon/wiki/Ellduino-extension)
