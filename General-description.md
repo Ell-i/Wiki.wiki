@@ -73,7 +73,8 @@ Currently available Ellduino boards are tracked in [Ellduino Board inventory](ht
 
 The [Ell-duino development environment](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-environment) consists of the Ellduino development board and the Ellduino extension to the Arduino IDE. 
 
-##[Board expansion headers](https://github.com/Ell-i/Hackathon/wiki/Ellduino-expansion-headers)
+The Ellduino development board includes a set of Arduino Due compatible [expansion headers.](https://github.com/Ell-i/Hackathon/wiki/Ellduino-expansion-headers)
+
 ##[Software extension](https://github.com/Ell-i/Hackathon/wiki/Ellduino-extension)
 ##[Hardware examples](https://github.com/Ell-i/Hackathon/wiki/Ellduino-hardware-examples)
 ##[Serial programming interface](https://github.com/Ell-i/Hackathon/wiki/Ellduino-serial-programming-interface)
