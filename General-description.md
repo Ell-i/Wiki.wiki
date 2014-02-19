@@ -67,7 +67,7 @@ This chapter offers basic information about the most essential functions of the 
 
 Basic information about the most essential functions of the [Ellduino system](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-board): development board and board inventory, development environment, board expansion headers,  analogue and binary inputs, digital output etc..
 
-Ellduino board is based STM32 cortex M0 -processor. It is like Arduino Due and Mega boards. See more[Development board](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-board).
+Ellduino board is based STM32 cortex M0 -processor. It is like Arduino Due and Mega boards. See more [Development board](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-board).
 ##[Board inventory](https://github.com/Ell-i/Hackathon/wiki/Ellduino-board-inventory)
 ##[Development environment](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-environment)
 ##[Board expansion headers](https://github.com/Ell-i/Hackathon/wiki/Ellduino-expansion-headers)
