@@ -71,7 +71,8 @@ Ellduino board is based STM32 cortex M0 -processor. It is like Arduino Due and M
 
 Currently available Ellduino boards are tracked in [Ellduino Board inventory](https://github.com/Ell-i/Hackathon/wiki/Ellduino-board-inventory).
 
-##[Development environment](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-environment)
+The [Ell-duino development environment](https://github.com/Ell-i/Hackathon/wiki/Ellduino-development-environment) consists of the Ellduino development board and the Ellduino extension to the Arduino IDE. 
+
 ##[Board expansion headers](https://github.com/Ell-i/Hackathon/wiki/Ellduino-expansion-headers)
 ##[Software extension](https://github.com/Ell-i/Hackathon/wiki/Ellduino-extension)
 ##[Hardware examples](https://github.com/Ell-i/Hackathon/wiki/Ellduino-hardware-examples)
