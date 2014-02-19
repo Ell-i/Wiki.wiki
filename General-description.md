@@ -76,8 +76,10 @@ The [Ell-duino development environment](https://github.com/Ell-i/Hackathon/wiki/
 The Ellduino development board includes a set of Arduino Due compatible [expansion headers.](https://github.com/Ell-i/Hackathon/wiki/Ellduino-expansion-headers)
 
 The [Ellduino extension](https://github.com/Ell-i/Hackathon/wiki/Ellduino-extension) is a software extension to the Arduino IDE.
-##[Hardware examples](https://github.com/Ell-i/Hackathon/wiki/Ellduino-hardware-examples)
-##[Serial programming interface](https://github.com/Ell-i/Hackathon/wiki/Ellduino-serial-programming-interface)
+
+There are several [Hardware examples](https://github.com/Ell-i/Hackathon/wiki/Ellduino-hardware-examples) available.
+
+Ellduino development board includes the [serial programming interface](https://github.com/Ell-i/Hackathon/wiki/Ellduino-serial-programming-interface).
 
 #Ell-i Runtime
 
