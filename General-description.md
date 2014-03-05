@@ -90,6 +90,8 @@ Ellduino development board includes the [serial programming interface](https://g
 
 # External components
 
+ell-i system aims to be compatible with the most Arduino shields. Unlike most other systems ell-i enables local DC-DC converters.
+  
 Default components so far seen compliance with ell-i system:
 
 ##[DHT22 humidity sensor](https://github.com/Ell-i/Hackathon/wiki/Components-DHT22-humidity-sensor)
