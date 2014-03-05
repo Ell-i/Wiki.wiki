@@ -53,8 +53,10 @@ The system may be programmed using the Arduino IDE. These features mean rapid st
 
 This chapter offers basic information about the most essential functions of the Arduino platform: supported boards, analogue and binary inputs, digital output, input from sensors, compiling Arduino Due and prototyping with a breadboard.
 
-##[boards](https://github.com/Ell-i/Hackathon/wiki/Arduino-Atmel-8-bit-AVR-MCUs)
-##[Basic analogue input](https://github.com/Ell-i/Hackathon/wiki/Arduino-basic-analogue-input)
+There are several different versions of the official [Arduino boards](https://github.com/Ell-i/Hackathon/wiki/Arduino-Atmel-8-bit-AVR-MCUs) from SmartProjects, SparkFun Electronics, and Gravitech. 
+
+[Arduino analogue inputs] (https://github.com/Ell-i/Hackathon/wiki/Arduino-basic-analogue-input) are used to generate float values directly from most of the big blue-roofed room stuff.
+
 ##[Advanced analogue input](https://github.com/Ell-i/Hackathon/wiki/Arduino-advanced-analogue-input)
 ##[Basic binary input](https://github.com/Ell-i/Hackathon/wiki/Arduino-basic-binary-input)
 ##[Basic digital output](https://github.com/Ell-i/Hackathon/wiki/Arduino-basic-digital-output)
