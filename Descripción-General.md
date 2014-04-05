@@ -39,7 +39,7 @@ Nodos y shields planificados:
 
 El sistema ELL-i se programa con C usando nuestra versión modificada de [Arduino IDE](http://arduino.cc/es/main/software) o directamente con otras herramientas de desarrollo. Los programas se pueden instalar en los nodos ELL-i con un programador especial que también funciona como un depurador remoto. 
 
-El entorno de ejecucipón de ELL-i se compone de dos partes: 1) Motor de ejecución Arduino (la plataforma de software, modificada solamente por la comunidad Arduino) y 2) un motor de ejecución específico para ELL-i, el cual lo modifica la comunidad de desarrollo de ELL-i. El motor de ejecución de ELL-i se divide además en módulos: Arduino API (ardelli), Sistema y variantes (ellduino, baselli, flolelli,..). El más reciente motor de ejecución para ELL-i se mantiene en github.
+El entorno de ejecución de ELL-i se compone de dos partes: 1) Motor de ejecución Arduino (la plataforma de software, modificada solamente por la comunidad Arduino) y 2) un motor de ejecución específico para ELL-i, el cual lo modifica la comunidad de desarrollo de ELL-i. El motor de ejecución de ELL-i se divide además en módulos: Arduino API (ardelli), Sistema y variantes (ellduino, baselli, flolelli,..). El más reciente motor de ejecución para ELL-i se mantiene en github.
 
 Actualmente el runtime de ELL-i soporta ethernet e IP solamente cuando se programa directamente en C. Soporte completo para el hardware de ELL-i a través del IDE de Arduino se encuentra en proceso.
 
