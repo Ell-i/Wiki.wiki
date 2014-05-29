@@ -4,4 +4,4 @@ Add your project here. A short description, a NAME for the project and a link to
 
 ## Gdb remote stub on Cortex M0
 
-https://bitbucket.org/jigsaw_echo/gstub
+https://bitbucket.org/jigsaw_echo/m0dbg/overview
