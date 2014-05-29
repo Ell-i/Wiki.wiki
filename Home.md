@@ -1,5 +1,7 @@
 Ell-i system main wiki
 
+# [[ELL-i Bare Metal Hackathon 28.-30.5.2014]]
+
 # [[General Description]]
 
 # [[Reference Manual]]
