@@ -17,7 +17,7 @@ Following make up the toolchain:
 
     % sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded
     % sudo apt-get update
-    % sudo apt-get install arm-none-eabi-gcc
+    % sudo apt-get install gcc-arm-none-eabi
 
 ### OpenOCD
 
@@ -97,6 +97,10 @@ I recommend inspecting the various linked PDF documents from the above pages. Yo
 luck with this 3rd party effort to re-package STM official libraries:
 
 * [https://github.com/Torrentula/STM32F4-workarea](STM32F4-workarea)
+
+ELL-i also provides a runtime library for STM32F0/4 boards, but it's still a work-in-progress so your mileage may vary:
+
+* [https://github.com/Ell-i/Runtime](ELL-i Runtime)
 
 ## Links
 
