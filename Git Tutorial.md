@@ -57,13 +57,23 @@ git status
 ### Useful links
 The following links may be beneficial for git details.
 
-- Rebasing -> [Git best practices][2]
-- Pull requests -> [Using pull requests][3]
-- Git configuration -> [First time git setup][4]
-- Git push configuration -> [Push.default matching or simple][5]
+- Basics                   -> [Git basics part 1][6]
+                           -> [Git basics part 2][7]
+                           -> [Git intermediate][8]
+- Git book                 -> [Git Pro Book][9]
+- Git reference            -> [Reference][10]
+- Git configuration        -> [First time git setup][4]
+- Git push configuration   -> [Push.default matching or simple][5]
+- Rebasing                 -> [Git best practices][2]
+- Pull requests            -> [Using pull requests][3]
 
-[1]: https://help.github.com/articles/generating-ssh-keys
-[2]: http://www.freelists.org/post/ell-i-developers/Git-best-practises-2-Rebasing-your-changes-on-the-elli-master
-[3]: https://help.github.com/articles/using-pull-requests
-[4]: http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup
-[5]: http://stackoverflow.com/questions/13148066/warning-push-default-is-unset-its-implicit-value-is-changing-in-git-2-0
+[1]:  https://help.github.com/articles/generating-ssh-keys
+[2]:  http://www.freelists.org/post/ell-i-developers/Git-best-practises-2-Rebasing-your-changes-on-the-elli-master
+[3]:  https://help.github.com/articles/using-pull-requests
+[4]:  http://git-scm.com/book/en/Getting-Started-First-Time-Git-Setup
+[5]:  http://stackoverflow.com/questions/13148066/warning-push-default-is-unset-its-implicit-value-is-changing-in-git-2-0
+[6]:  http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1
+[7]:  http://readwrite.com/2013/10/02/github-for-beginners-part-2
+[8]:  http://rogerdudler.github.io/git-guide/
+[9]:  http://git-scm.com/book
+[10]: http://gitref.org/
